@@ -4,3 +4,5 @@
 # * [错误码](https://github.com/globalsacnner/open-api/wiki/4.%E9%94%99%E8%AF%AF%E7%A0%81)
 # * [快递公司](https://github.com/globalsacnner/open-api/wiki/5.%E5%BF%AB%E9%80%92%E5%85%AC%E5%8F%B8)
 # * [分页查询商品信息](https://github.com/globalsacnner/open-api/wiki/6.%E5%88%86%E9%A1%B5%E6%9F%A5%E8%AF%A2%E5%95%86%E5%93%81%E4%BF%A1%E6%81%AF)
+# * [查询商品可用库存](https://github.com/globalsacnner/open-api/wiki/7.%E6%9F%A5%E8%AF%A2%E5%95%86%E5%93%81%E5%8F%AF%E7%94%A8%E5%BA%93%E5%AD%98%0A)
+# * [修改商品可用库存](https://github.com/globalsacnner/open-api/wiki/8.%E4%BF%AE%E6%94%B9%E5%95%86%E5%93%81%E5%8F%AF%E7%94%A8%E5%BA%93%E5%AD%98)
