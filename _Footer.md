@@ -1,1 +1,0 @@
-[分页查询商品信息](https://github.com/globalsacnner/open-api/wiki/6.分页查询商品信息)
